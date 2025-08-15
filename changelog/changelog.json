@@ -1,0 +1,293 @@
+{
+  "databaseChangeLog": [
+    {
+      "changeSet": {
+        "id": "analysis-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/analysis.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "anomalies-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/anomalies.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "auth_sf_exploded-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/auth_sf_exploded.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "events-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/events.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "ic_rules-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/ic_rules.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "litiges-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/litiges.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "multidim_-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/multidim_.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "parameters-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/parameters.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "Params_Visa-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/Params_Visa.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "reconciliation-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/reconciliation.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "script_migration-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/script_migration.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "sf_rules-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/sf_rules.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "trx_basell-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/trx_basell.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "type_charge-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/type_charge.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "type_description-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/type_description.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "visa_clean-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/visa_clean.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "changeSet": {
+        "id": "visa_predictions-1",
+        "author": "p2s_admin",
+        "changes": [
+          {
+            "sqlFile": {
+              "path": "sql/visa_predictions.sql",
+              "relativeToChangelogFile": true,
+              "splitStatements": true,
+              "stripComments": true,
+              "dbms": "postgresql"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

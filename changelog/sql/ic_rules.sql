@@ -1,0 +1,37 @@
+CREATE TABLE IF NOT EXISTS target2.ic_rules (
+    "ic_card_brand" VARCHAR(255),
+    "ic_card_type" VARCHAR(255),
+    "ic_card_class" VARCHAR(255),
+    "ic_card_product" VARCHAR(255),
+    "ic_region" VARCHAR(255),
+    "ic_chanel" VARCHAR(255),
+    "ic_feetier" VARCHAR(255),
+    "ic_transactiontype" VARCHAR(255),
+    "ic_special_condition" VARCHAR(255),
+    "ic_min_amount_range" DECIMAL(12, 2),
+    "ic_max_amount_range" DECIMAL(12, 2),
+    "ic_fixed_fee" VARCHAR(255),
+    "ic_percetage_fee" VARCHAR(255),
+    "ic_maxfee" VARCHAR(255),
+    "ic_cc" VARCHAR(255),
+    "ic_DocumentName" VARCHAR(255),
+    "ic_PageNumber" VARCHAR(255),
+    "ic_DocumentDate" DATE,
+    "ic_trx_range" VARCHAR(255),
+    "ic_quantity_range" VARCHAR(255),
+    "ic_cc_ex" VARCHAR(255),
+    "id" INTEGER PRIMARY KEY,
+    "ic_technology" VARCHAR(255),
+    "ic_ird" VARCHAR(255),
+    "scheme" VARCHAR(255)
+);
+INSERT INTO target2.ic_rules ("ic_card_brand", "ic_card_type", "ic_card_class", "ic_card_product", "ic_region", "ic_chanel", "ic_feetier", "ic_transactiontype", "ic_special_condition", "ic_min_amount_range", "ic_max_amount_range", "ic_fixed_fee", "ic_percetage_fee", "ic_maxfee", "ic_cc", "ic_DocumentName", "ic_PageNumber", "ic_DocumentDate", "ic_trx_range", "ic_quantity_range", "ic_cc_ex", "id", "ic_technology", "ic_ird", "scheme") VALUES
+('mastercard', 'debit', 'consumer', 'mastercard_consumer_debit', 'domestic', 'cha*', 'mobile_contactless_nfc', 'tra*', 'spe*', 0, Infinity, '0', '0.002', NULL, 'mastercard.debit.mastercardconsumerdebit.domestic.cha*.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.debit.mastercardconsumerdebit.domestic.cha*.tra*.spe*|0-inf:0-inf', 42, 'contactless', 'm1', NULL), 
+('mastercard', 'credit', 'consumer', 'any', 'domestic', 'cha*', 'mobile_contactless_nfc', 'tra*', 'spe*', 0, NULL, '0', '0.003', NULL, 'mastercard.credit.any.domestic.cha*.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.credit.any.domestic.cha*.tra*.spe*|0-inf:0-inf', 39, 'contactless', 'm2', NULL), 
+('mastercard', 'credit', 'consumer', 'any', 'domestic', 'cha*', 'mobile_contactless_nfc', 'tra*', 'spe*', 0, Infinity, '0', '0.003', NULL, 'mastercard.credit.any.domestic.cha*.contactless.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.credit.any.domestic.cha*.contactless.tra*.spe*|0-inf:0-inf', 45, 'contactless', 'm1', NULL), 
+('mastercard', 'credit', 'consumer', 'any', 'domestic', 'cha*', 'chip_&_pin', 'tra*', 'spe*', 0, Infinity, '0', '0.003', NULL, 'mastercard.credit.any.domestic.cha*.chip-pin_verified.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.credit.any.domestic.cha*.chip-pin_verified.tra*.spe*|0-inf:0-inf', 46, 'chip-pin_verified', 't1', NULL), 
+('mastercard', 'credit', 'consumer', 'any', 'domestic', 'cha*', 'merchant_ucaf', 'tra*', 'spe*', 0, Infinity, '0', '0.003', '0.09', 'mastercard.credit.any.domestic.cha*.secure_e-commerce.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.credit.any.domestic.cha*.secure_e-commerce.tra*.spe*|0-inf:0-inf', 47, 'secure_e-commerce', '24', NULL), 
+('mastercard', 'debit', 'consumer', 'mastercard_consumer_debit', 'domestic', 'cha*', 'mobile_contactless_nfc', 'tra*', 'spe*', 0, Infinity, '0', '0.002', NULL, 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.contactless.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.contactless.tra*.spe*|0-inf:0-inf', 48, 'contactless', 'm1', NULL), 
+('mastercard', 'debit', 'consumer', 'mastercard_consumer_debit', 'domestic', 'cha*', 'chip_&_pin', 'tra*', 'spe*', 0, Infinity, '0', '0.002', NULL, 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.chip-pin_verified.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.chip-pin_verified.tra*.spe*|0-inf:0-inf', 49, 'chip-pin_verified', 't1', NULL), 
+('mastercard', 'debit', 'consumer', 'mastercard_consumer_debit', 'domestic', 'cha*', 'merchant_ucaf', 'tra*', 'spe*', 0, Infinity, '0', '0.002', '0.09', 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.secure_e-commerce.tra*.spe*', 'MC_interchange_France.pdf', '1', '06-11-2024', '0-inf', '0-inf', 'mastercard.debit.mastercard_consumer_debit.domestic.cha*.secure_e-commerce.tra*.spe*|0-inf:0-inf', 50, 'secure_e-commerce', '24', NULL);
+

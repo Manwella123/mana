@@ -1,0 +1,22 @@
+services:
+  liquibase-init:
+    image: liquibase/liquibase:latest
+    container_name: liquibase-init-runner
+    depends_on:
+      - postgres
+    volumes:
+      - ./changelog:/liquibase/changelog
+    command: >
+      bash -c "
+      liquibase \
+      --url=jdbc:postgresql://postgres:5432/postgres \
+      --username=postgres \
+      --password=pass \
+      --changeLogFile=changelog/changelog.init.json \
+      update
+      "
+networks:
+  default:
+    name: docker-compose_default
+    external: true
+

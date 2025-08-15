@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  postgres-local:
+    image: postgres:15
+    container_name: postgres-local
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: pass
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  liquibase:
+    image: liquibase/liquibase:4.23
+    container_name: liquibase
+    depends_on:
+      - postgres-local
+    volumes:
+      - ../changelog:/liquibase/changelog
+      - ../liquibase.properties:/liquibase/liquibase.properties
+    command: --defaultsFile=/liquibase/liquibase.properties update
+
+volumes:
+  postgres-data:

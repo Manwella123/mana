@@ -1,0 +1,73 @@
+"Code_charge","Charge_Type","Classification","Canal","Origine","id"
+"2"," International Acquiring Fee","Facturation","Commun","International",1
+"3"," Special Airline Fees (SAF)","Facturation","Commun","International",2
+"4"," Currency Conversion Fees","Facturation","Commun","International",3
+"5"," Currency Conversion Fee Allocations","Facturation","Commun","International",4
+"6"," Returned Item Charges","Gestion des transactions","Commun","Domestique",5
+"7"," Escrow","Gestion des transactions","Commun","Domestique",6
+"8"," Currency Rate Difference","Gestion des transactions","Commun","Domestique",7
+"9"," Cross-Border USD","Gestion des transactions","Commun","International",8
+"10"," Cross-Border USD Allocation","Gestion des transactions","Commun","International",9
+"11"," International Service Assessment (ISA)","Gestion des transactions","Commun","International",10
+"12"," International Service Assessment Allocation","Gestion des transactions","Commun","International",11
+"13"," Visa Processing Charge","Facturation","Commun","Domestique",12
+"14"," Network Processing Charge","Facturation","Commun","Domestique",13
+"15"," ISA Credit Rebate","Facturation","Commun","International",14
+"16"," Fx Timing Difference","Gestion des transactions","Commun","International",15
+"17"," Cross-Currency Fx Difference","Gestion des transactions","Commun","International",16
+"18"," Candidate Fx Difference","Gestion des transactions","Commun","International",17
+"19"," No Conversion Difference","Gestion des transactions","Commun","Domestique",18
+"20"," Timing Cross Difference","Gestion des transactions","Commun","International",19
+"21"," Timing Candidate Difference","Gestion des transactions","Commun","International",20
+"22"," Timing Cross-Candidate Difference","Gestion des transactions","Commun","International",21
+"23"," No Conversion Cross-Rate Diff","Gestion des transactions","Commun","International",22
+"24"," ISA Single Currency Non-Internet","Gestion des transactions","Commun","International",23
+"25"," Issuer Region ISA Allocation","Gestion des transactions","Commun","International",24
+"26"," ISA Acquirer Redirected","Gestion des transactions","Commun","International",25
+"27"," Issuer ISA Charge Single Currency","Gestion des transactions","Commun","International",26
+"28"," Issuer ISA Allocation Single Currency","Gestion des transactions","Commun","International",27
+"29"," Acquirer ISA Charge Multicurrency","Gestion des transactions","Commun","International",28
+"30"," AISA Allocation Multicurrency Cash","Gestion des transactions","Commun","International",29
+"31"," Acquirer ISA Charge Single Currency","Gestion des transactions","Commun","International",30
+"32"," AISA Allocation Single Currency Cash","Gestion des transactions","Commun","International",31
+"33"," ISA Allocation Single Currency Internet","Gestion des transactions","Commun","International",32
+"34"," AISA Allocation Multicurrency POS","Gestion des transactions","POS","International",33
+"35"," AISA Allocation Single Currency POS","Gestion des transactions","POS","International",34
+"36"," Network Security","Risque & fraud management","Commun","Domestique",35
+"37"," Acquirer International E-Commerce","Gestion des transactions","Commun","International",36
+"38"," Network Premier Issuer","Gestion des transactions","Commun","Domestique",37
+"39"," Transaction Integrity Fee","Conformité","Commun","Domestique",38
+"40"," IAF Single Currency Cash","Facturation","Commun","International",39
+"41"," IAF Multi Currency Cash","Facturation","Commun","International",40
+"42"," AISA Charge Base Purchase","Services cartes","Commun","International",41
+"43"," AISA Charge Enhanced Purchase","Services cartes","Commun","International",42
+"44"," INTL ACQ Service Fee Multi Currency Purchase","Facturation","Commun","International",43
+"45"," INTL ACQ Service Fee Single Currency Purchase","Facturation","Commun","International",44
+"46"," INTL ACQ Service Fee Multi Currency Cash","Facturation","Commun","International",45
+"47"," INTL ACQ Service Fee Single Currency Cash","Facturation","Commun","International",46
+"48"," IAF Single Currency Purchase","Facturation","Commun","International",47
+"49"," IAF Multi Currency Purchase","Facturation","Commun","International",48
+"50"," AISA Charge-Multi Currency Purchase","Facturation","Commun","International",49
+"51"," AISA Charge-Single Currency Purchase","Facturation","Commun","International",50
+"52"," Network Infrastructure Assessment","Equipements, Simulateurs & interfaces","Commun","Domestique",51
+"53"," PIN-less POS","Gestion des flux","POS","Domestique",52
+"54"," Cross-Border Service Allocation","Facturation","Commun","International",53
+"55"," AISA Allocation Base Purchase","Facturation","Commun","International",54
+"56"," AISA Allocation Enhanced Purchase","Facturation","Commun","International",55
+"60"," VISA TRAN INQUIRY REQUESTS WITHIN 6 MONTHS               ","Publication, Consultations et Reporting","Commun","Domestique",56
+"70"," VISA TRAN INQUIRY REQUESTS OLDER THAN 6 MONTHS           ","Publication, Consultations et Reporting","Commun","Domestique",57
+"480"," IMAGES ADDED OR UPLOADEDX                                ","Services ATM","Commun","Domestique",58
+"540"," EXCEPTION FILE   ADDS/CHANGES   ","Publication, Consultations et Reporting","Commun","Domestique",59
+"560"," EXCEPTION FILE INQUIRIES                                 ","Publication, Consultations et Reporting","Commun","Domestique",60
+"570"," FRAUD REPORTS SUBMITTED                                  ","Publication, Consultations et Reporting","Commun","Domestique",61
+"705"," Dispute Financial Status Advice","Publication, Consultations et Reporting","Commun","Domestique",62
+"901"," ATM Fees Differential, Interregion","Facturation","ATM","Domestique",63
+"902"," Rounding Difference","Gestion des transactions","Commun","Domestique",64
+"903"," US Fee Differential","Facturation","Commun","Domestique",65
+"904"," US SMIR Fee Differentials","Facturation","Commun","Domestique",66
+"911"," ATM Fees Differential, Intraregion","Facturation","ATM","Domestique",67
+"912"," Consumer Fee Differentials","Facturation","Commun","Domestique",68
+"913"," Rewards Fee Differentials","Facturation","Commun","Domestique",69
+"920"," AP Intraregion Fee Differential","Facturation","Commun","International",70
+"921"," Obsolete","Autre","Commun","Domestique",71
+"0"," Other","Autre","Commun","Domestique",72
